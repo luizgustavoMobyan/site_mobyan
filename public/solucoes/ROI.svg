@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg data-bbox="-2 -2 68 68" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" height="64" width="64" data-type="ugc">
+    <g>
+        <mask fill="#ffffff" id="b2b67eff-77b3-4d4b-83b3-d5afd72f12a3">
+            <path d="M0 0h64v64H0z"/>
+        </mask>
+        <path fill-opacity=".1" fill="#9CBAC9" d="M0 0h64v64H0z"/>
+        <path mask="url(#b2b67eff-77b3-4d4b-83b3-d5afd72f12a3)" fill-opacity=".2" fill="#9CBAC9" d="M0 0v-2h-2v2zm64 0h2v-2h-2zm0 64v2h2v-2zM0 64h-2v2h2zM0 0v2h64v-4H0zm64 0h-2v64h4V0zm0 64v-2H0v4h64zM0 64h2V0h-4v64z"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.083" stroke="#9E3667" d="M32 38.667V47" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.083" stroke="#9E3667" d="M38.667 35.333V47" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.083" stroke="#9E3667" d="M45.334 28.667V47" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.083" stroke="#9E3667" d="m48.667 17-14.41 14.41a.833.833 0 0 1-1.18 0l-5.487-5.487a.834.834 0 0 0-1.178 0L15.334 37" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.083" stroke="#9E3667" d="M18.667 42v5" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.083" stroke="#9E3667" d="M25.334 35.333V47" fill="none"/>
+    </g>
+</svg>

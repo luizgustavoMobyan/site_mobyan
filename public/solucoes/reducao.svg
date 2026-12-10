@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg data-bbox="-2 -2 68 68" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" height="64" width="64" data-type="ugc">
+    <g>
+        <mask fill="#ffffff" id="1eb367f4-36d2-4c52-a087-9f1c0f34eb5e">
+            <path d="M0 0h64v64H0z"/>
+        </mask>
+        <path fill-opacity=".1" fill="#9CBAC9" d="M0 0h64v64H0z"/>
+        <path mask="url(#1eb367f4-36d2-4c52-a087-9f1c0f34eb5e)" fill-opacity=".2" fill="#9CBAC9" d="M0 0v-2h-2v2zm64 0h2v-2h-2zm0 64v2h2v-2zM0 64h-2v2h2zM0 0v2h64v-4H0zm64 0h-2v64h4V0zm0 64v-2H0v4h64zM0 64h2V0h-4v64z"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke="#9E3667" d="M36.713 36.713 47 47" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke="#9E3667" d="M47 38.667V47h-8.333" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke="#9E3667" d="M47 17 32 32l-6.666-6.667-10 10" fill="none"/>
+        <path stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke="#9E3667" d="M47 25.333V17h-8.333" fill="none"/>
+    </g>
+</svg>

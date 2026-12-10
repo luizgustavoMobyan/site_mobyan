@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Variáveis de ambiente: nunca vão para o GitHub (só o .env.example)
+.env
+.env.*
+!.env.example
+
+# Sistema e ferramentas
+.DS_Store
+Thumbs.db
+*.log
+.vercel
+coverage
